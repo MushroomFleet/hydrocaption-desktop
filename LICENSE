@@ -1,0 +1,55 @@
+HydroCaption Desktop — Binary Distribution & Freeware License
+
+Copyright (c) 2026 Drift Johnson (MushroomFleet). All rights reserved.
+
+1. Grant of License (Official Binaries Only)
+   Subject to the terms of this License, the copyright holder grants you a
+   non-exclusive, non-transferable, revocable, royalty-free license to download,
+   install, and run official unmodified compiled installer distributions of
+   HydroCaption Desktop (including macOS `.dmg` and Windows `.exe` / `.msi`
+   packages published at https://github.com/MushroomFleet/hydrocaption-desktop)
+   for personal, educational, academic research, or commercial end-use.
+
+2. Source Code & Restrictions
+   The source code of HydroCaption is proprietary and maintained privately by
+   the copyright holder. Except as expressly permitted by applicable law or
+   separate written permission from the copyright holder, you may not:
+   (a) copy, publish, sell, sublicense, lease, or redistribute the HydroCaption
+       installers or application binaries (please link users to the official
+       GitHub Releases page instead);
+   (b) reverse engineer, decompile, disassemble, or modify the compiled
+       HydroCaption application binary;
+   (c) remove or alter any copyright, trademark, attribution, or third-party
+       license notices included with the software.
+
+3. User Outputs & Data Ownership
+   You retain full ownership of your audio files, Caption Record sidecars
+   (`.hydro.json`), custom instruction profiles, Output Collections, Prompt Gen
+   rulebooks, exported datasets, and review ratings created with HydroCaption.
+
+4. Third-Party Components & Separate Licenses
+   HydroCaption Desktop bundles or relies on third-party open-source software
+   and external runtime components, including standalone `ffmpeg` and `ffprobe`
+   media utilities licensed under the GNU General Public License v3.0 or later
+   (GPL-3.0-or-later), which HydroCaption invokes solely as separate external
+   subprocesses over standard OS process interfaces.
+
+   Nothing in this License restricts your rights under the licenses of those
+   third-party components. Complete attributions, license terms, and upstream
+   source links are provided in:
+   - Windows: 3RD_PARTY_NOTICES_WINDOWS.md
+   - macOS:   3RD_PARTY_NOTICES_MACOS.md
+
+5. Trademarks
+   "HydroCaption" and "MushroomFleet" are identifiers of the copyright holder
+   and may not be used to endorse or promote derivative products without prior
+   written permission.
+
+6. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+   IN THE SOFTWARE.
